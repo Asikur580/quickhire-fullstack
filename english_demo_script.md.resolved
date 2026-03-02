@@ -1,0 +1,58 @@
+# 🎙️ QuickHire Demo Video Script (English)
+
+This script is designed for a **3–5 minute** screen-recorded demo. Follow the **[Visual Action]** while speaking the **"Voiceover"** text.
+
+---
+
+## 🟢 Part 1: Introduction (30s)
+**[Visual Action]**: Start on the Homepage (`localhost:3000`). Scroll slightly to show the hero section.
+
+**Voiceover**:
+"Hello everyone! Today, I’m excited to walk you through **QuickHire**, a modern, full-stack job board application built with Next.js 14 and Laravel 10. QuickHire is designed to bridge the gap between talented job seekers and top companies with a premium, lightning-fast user experience."
+
+---
+
+## 🔍 Part 2: Job Listing & Discovery (1m)
+**[Visual Action]**: Scroll down to the job listings. Type "Lead" in the search bar. Then clear it and click the "Engineering" category filter.
+
+**Voiceover**:
+"Let’s start with the job seeker experience. On the homepage, users can instantly browse through thousands of opportunities. Our **Live Search** allows you to find roles by title or company with zero lag. 
+
+For a more tailored search, we have built-in **Category Filters**. Whether you're looking for Engineering, Design, or Marketing roles, you can find the perfect match with just one click. Each job card provides a clear overview of the role type, company branding, and location."
+
+---
+
+## 📄 Part 3: Job Details & Application (1m)
+**[Visual Action]**: Click on a job card (e.g., "Full Stack Engineer"). Scroll through the details. Click "Apply Now" to jump to the form. Fill it out quickly.
+
+**Voiceover**:
+"Once you find a role that interests you, clicking in takes you to a comprehensive **Job Details** page. Here, we provide everything a candidate needs: a clear salary range, detailed responsibilities, and technical requirements.
+
+Applying is just as seamless. Our integrated **Application Form** handles validation automatically. Simply enter your details, provide a link to your resume, and add a cover note. Once submitted, candidates receive instant feedback, and the application is securely stored in our backend."
+
+---
+
+## 🛠️ Part 4: Admin Dashboard (1.5m)
+**[Visual Action]**: Navigate to `/admin`. Show the stats cards. Click "Add New Job". Type a new job (e.g., "Senior React Developer" at "Google"). Click publish. Then delete one of the existing jobs.
+
+**Voiceover**:
+"Now, let’s switch gears to the **Admin Dashboard**. This is where recruiters and site managers have full control. At a glance, the dashboard provides live analytics: total job listings, active roles, and a total count of applications received.
+
+Creating a new listing is straightforward. The **Job Creator** supports rich fields, including custom company branding colors and 'Featured' status toggles. Notice how responsive the form is—we’ve optimized every input for speed.
+
+Admins can also manage existing listings effortlessly. You can toggle job visibility with a single click or permanently delete listings and their associated applications using our secure confirmation flow."
+
+---
+
+## 🏁 Part 5: Conclusion (30s)
+**[Visual Action]**: Return to the homepage and scroll to the bottom/footer.
+
+**Voiceover**:
+"And that wraps up our walkthrough! QuickHire combines a high-performance REST API with a stunning, responsive frontend to deliver a top-tier recruitment platform. Thank you for watching, and I look forward to your feedback!"
+
+---
+
+### 💡 Pro-Tips for your Recording:
+1. **Speak Slowly**: Pause for 1-2 seconds between sections to let the viewer see what you're doing.
+2. **Smooth Cursor**: Move your mouse deliberately and slowly. Avoid fast or "shaky" movements.
+3. **Check Audio**: Ensure your microphone is clear and background noise is minimal.

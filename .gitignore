@@ -1,0 +1,28 @@
+# General
+.DS_Store
+.idea/
+.vscode/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backend
+quickhire-backend/node_modules/
+quickhire-backend/vendor/
+quickhire-backend/.env
+quickhire-backend/storage/*.key
+quickhire-backend/public/storage
+quickhire-backend/public/hot
+quickhire-backend/.phpunit.result.cache
+quickhire-backend/Homestead.json
+quickhire-backend/Homestead.yaml
+
+# Frontend
+quickhire-frontend/node_modules/
+quickhire-frontend/.next/
+quickhire-frontend/out/
+quickhire-frontend/build/
+quickhire-frontend/.env*.local
+quickhire-frontend/.vercel
+quickhire-frontend/next-env.d.ts
